@@ -42,7 +42,6 @@ components:
         q5: {type: string}
         q6: {type: string}
         q7: {type: string}
-        q8: {type: string}
         q9: {type: string}
         free_text: {type: string}
         agent_name: {type: string}
