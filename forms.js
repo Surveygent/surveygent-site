@@ -72,16 +72,13 @@
       });
       var trackIds =
         track === "buyer"
-          ? ["b6", "b7", "b8", "b9", "b10", "b11", "q10"]
+          ? ["b6", "b7", "b9", "b10"]
           : track === "user"
-            ? ["u6", "u7", "u8", "u9", "q10u"]
+            ? ["u6", "u7", "u8", "u9"]
             : [];
       trackIds.forEach(function (id) {
         body[id] = fieldValue(interview, id) || "skip";
       });
-      if (track === "buyer" || track === "user") {
-        body.q11 = fieldValue(interview, "q11") || "skip";
-      }
       var other = fieldValue(interview, "free_text");
       if (other) body.free_text = other;
       var refParam = new URLSearchParams(window.location.search).get("ref") || "";
